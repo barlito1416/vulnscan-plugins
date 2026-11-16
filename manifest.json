@@ -374,10 +374,6 @@
       "sha256": "7ab377a8ba3afb5b37d7103e023745c01bf5025bfa89ded4fc3b171f5c522a35"
     },
     {
-      "file": "plugins/nvd/nvd-apache-http-server-cve-2020-11993.json",
-      "sha256": "5188362b33c867bbc656f65288dbdea12a7c7f247c2d59893f3a2125bed9c09c"
-    },
-    {
       "file": "plugins/nvd/nvd-apache-http-server-cve-2020-13950.json",
       "sha256": "516413993fadcd1a6ef68c9dd0871dae0f31dd89c364b5fa2fe66cf2a0bc9dcc"
     },
@@ -580,6 +576,10 @@
     {
       "file": "plugins/nvd/nvd-apache-http-server-cve-2025-59775.json",
       "sha256": "bd03572908c2fc4b2fcf9531db50d30d25f1a8d2c7e8cf6d73ad0ecca6809751"
+    },
+    {
+      "file": "plugins/nvd/nvd-apache-http-server-cve-2026-119618.json",
+      "sha256": "8d65d2b5ca8ea8d7013bf7894da75be70a634aa739522b98a38a55034d6187b9"
     },
     {
       "file": "plugins/nvd/nvd-apache-http-server-cve-2026-23918.json",
@@ -4634,10 +4634,6 @@
       "sha256": "e351e7772ee1142ef64691222a4b51681feb716fb858c2e27f16977f27ed9188"
     },
     {
-      "file": "plugins/nvd/nvd-kibana-cve-2026-72672.json",
-      "sha256": "89ab754af79616c848f240711790c9d2300836b256ba8c9cb8281c34972bdf63"
-    },
-    {
       "file": "plugins/nvd/nvd-kibana-cve-2026-72675-1.json",
       "sha256": "21c87aeaac6460d09552e051dd43557bd6b7925461000dca102b50bddd1f06c1"
     },
@@ -5350,18 +5346,6 @@
       "sha256": "dc3d67df6eda81138360cb6641b7068288077cb7d39d45c3c08cfffcdee6fcb9"
     },
     {
-      "file": "plugins/nvd/nvd-mongodb-cve-2016-3104-1.json",
-      "sha256": "90a6e616cee8a3ef9e60ddb3f73f7f558265dbaf291dc17d5d848f1cade49cda"
-    },
-    {
-      "file": "plugins/nvd/nvd-mongodb-cve-2016-3104-2.json",
-      "sha256": "f4d3ef96db5d26c79060158c0c62da9e0984931b2a0b218356c2aea39fc31d66"
-    },
-    {
-      "file": "plugins/nvd/nvd-mongodb-cve-2017-14227.json",
-      "sha256": "6f057744f5a1ed2867858e4fc09a801662596d799776d0f87a012686ccc12176"
-    },
-    {
       "file": "plugins/nvd/nvd-mongodb-cve-2017-15535.json",
       "sha256": "5286690b891c4c9ae984fe4895de4e6bd768eb1b2a9e129845c14ed988b54678"
     },
@@ -5394,14 +5378,6 @@
       "sha256": "8fcd664f0b0142b7282382dc219115534c0c34e64ba3693420149dbc71bc6ac4"
     },
     {
-      "file": "plugins/nvd/nvd-mongodb-cve-2020-7925-1.json",
-      "sha256": "301a0707f6a673d273650f160db38feb52d85ecf4f8edab4d37008e16db38160"
-    },
-    {
-      "file": "plugins/nvd/nvd-mongodb-cve-2020-7925-2.json",
-      "sha256": "d75f84da694e70f815e4a19c77492a50426234fcde526ab4046fd7b3356049fb"
-    },
-    {
       "file": "plugins/nvd/nvd-mongodb-cve-2024-1351-1.json",
       "sha256": "8826ee3922a444b8c71310d46b9a0914ec620397266b871e967fe6292627d78a"
     },
@@ -5428,14 +5404,6 @@
     {
       "file": "plugins/nvd/nvd-mongodb-cve-2024-3372-3.json",
       "sha256": "5570b2a3d92beee7f25acb8e66cfd8f9793a7295a947121044bbe8685f283085"
-    },
-    {
-      "file": "plugins/nvd/nvd-mongodb-cve-2024-7553-1.json",
-      "sha256": "116b7880737adc3bb85c06beacb1d70ac1608f2278f6836f45623ef7475a7e17"
-    },
-    {
-      "file": "plugins/nvd/nvd-mongodb-cve-2024-7553-2.json",
-      "sha256": "61d7263e2acc758f224ccd975c8b779d1c7baf03b8ab4729d6277216d4a58647"
     },
     {
       "file": "plugins/nvd/nvd-mongodb-cve-2025-0755-1.json",
@@ -5544,6 +5512,34 @@
     {
       "file": "plugins/nvd/nvd-mongodb-cve-2025-6714-3.json",
       "sha256": "717987bc95bfc48c9b47292dfa7dddc2e46eaf535924d4e68d4500604c125df1"
+    },
+    {
+      "file": "plugins/nvd/nvd-mongodb-cve-2026-118383-1.json",
+      "sha256": "2dbf1ce0342c2c31c7498f965aff3350c54bbf9586211352e6c1b57f304785dc"
+    },
+    {
+      "file": "plugins/nvd/nvd-mongodb-cve-2026-118383-2.json",
+      "sha256": "6f3f99b0c58f3f9109ec69ebc53a6e856767956487929fd343ea0cf7ba44c553"
+    },
+    {
+      "file": "plugins/nvd/nvd-mongodb-cve-2026-118383-3.json",
+      "sha256": "7a100b7f6506015b5967a1945f37c98aa53fe926bd5c8cc0b3f1a6c3a6fee71a"
+    },
+    {
+      "file": "plugins/nvd/nvd-mongodb-cve-2026-118383-4.json",
+      "sha256": "ba215cc3ccc1803aa838c605011cbc1951fd64de3c74bce6415a12597f50f849"
+    },
+    {
+      "file": "plugins/nvd/nvd-mongodb-cve-2026-118383-5.json",
+      "sha256": "ea4b02207f4f35b3d1bc3bc200056531fe40de7d82412777b7dc7826f6853c39"
+    },
+    {
+      "file": "plugins/nvd/nvd-mongodb-cve-2026-118383-6.json",
+      "sha256": "f1fea14b58a3745676d9b0b81d159655d1363c08679a861c35e7c1fe7d5d127f"
+    },
+    {
+      "file": "plugins/nvd/nvd-mongodb-cve-2026-118383-7.json",
+      "sha256": "2363f8bd93d560fc95e50bc55c6755acd5b96bb3867d9e89a529ff2ede7e34c3"
     },
     {
       "file": "plugins/nvd/nvd-mongodb-cve-2026-11933-1.json",
@@ -6730,14 +6726,6 @@
       "sha256": "dc667d3c070fcc487042ee9186397239e0277dac7a61161883499bb8be844c9c"
     },
     {
-      "file": "plugins/nvd/nvd-openssh-cve-2010-5107-28.json",
-      "sha256": "22ab520e4567773bbe5efc7173689c2e98e7899f61ceb354ae4e7009b3efe036"
-    },
-    {
-      "file": "plugins/nvd/nvd-openssh-cve-2010-5107-29.json",
-      "sha256": "16dd755e3cfe2d90c1bfc0641ed13095d600a9484817cf77e584b865f967c480"
-    },
-    {
       "file": "plugins/nvd/nvd-openssh-cve-2010-5107-3.json",
       "sha256": "5c4b10914741b3597dd34f4de95f83ef223e86488985254e751673532dca57f3"
     },
@@ -6928,6 +6916,14 @@
     {
       "file": "plugins/nvd/nvd-openssh-cve-2024-6387-5.json",
       "sha256": "8bf467cf2cf0ceedd256d36c9be06dd1cb5fa4740c870ccc81db5fdfa0e474ec"
+    },
+    {
+      "file": "plugins/nvd/nvd-openssh-cve-2026-123158-1.json",
+      "sha256": "a61267a4a8a8b01e6861d46c9b0a825bb0aa8779eac32875d867d6da4fe1fb8d"
+    },
+    {
+      "file": "plugins/nvd/nvd-openssh-cve-2026-123158-2.json",
+      "sha256": "4caa918e133db6f019b96ae29a6049d3c76f6a9921952394e51fbad4dbb8de86"
     },
     {
       "file": "plugins/nvd/nvd-openssh-cve-2026-35385.json",
