@@ -866,32 +866,8 @@
       "sha256": "6d30695531db4d3ef443ba57a7f9e0c53b8872ed020a66bb5f57c2a601775ef3"
     },
     {
-      "file": "plugins/nvd/nvd-drupal-cve-2016-3171-15.json",
-      "sha256": "cd9b4e11bd2a9252e5514e1aad306b15e1be4273a807afe637cb42db4259d22a"
-    },
-    {
-      "file": "plugins/nvd/nvd-drupal-cve-2016-3171-16.json",
-      "sha256": "da4de7428a3d7af65fde28065fde939181fb4b00176158cb36d9b47f38c79b02"
-    },
-    {
-      "file": "plugins/nvd/nvd-drupal-cve-2016-3171-17.json",
-      "sha256": "1d771fa015bc74f0415d89dd1fb757f80c77ec716a018178dd0581ce09d4714f"
-    },
-    {
-      "file": "plugins/nvd/nvd-drupal-cve-2016-3171-18.json",
-      "sha256": "3d01132dc7c8dcc55f37206f49c6deba3444ba24cdad12aa44814fdb00dc2bd3"
-    },
-    {
-      "file": "plugins/nvd/nvd-drupal-cve-2016-3171-19.json",
-      "sha256": "6197bed1eb65e36648a0f69aa24357116efe6deeee16a43f1b55b3b752f3b772"
-    },
-    {
       "file": "plugins/nvd/nvd-drupal-cve-2016-3171-2.json",
       "sha256": "b4856f5b2871fb4705b34e9843b6f06873cd99ba0f8fe3bc149e88a6bbe9c969"
-    },
-    {
-      "file": "plugins/nvd/nvd-drupal-cve-2016-3171-20.json",
-      "sha256": "5aa401dcee161c8de0f5fdf0a62752a3c4deef176677774a12172ed20d44262a"
     },
     {
       "file": "plugins/nvd/nvd-drupal-cve-2016-3171-3.json",
@@ -1412,6 +1388,30 @@
     {
       "file": "plugins/nvd/nvd-drupal-cve-2024-55638-3.json",
       "sha256": "d483e284bb96681a9d986dea71c5549e1f714180cb6f14f0114d5c0b19be9a97"
+    },
+    {
+      "file": "plugins/nvd/nvd-drupal-cve-2026-132165-1.json",
+      "sha256": "b71fe33a6d85013386a599ac1fc419a8055a3f830a27d4a11cbd3e948c8af5f0"
+    },
+    {
+      "file": "plugins/nvd/nvd-drupal-cve-2026-132165-2.json",
+      "sha256": "dcc6ded53511dc07c04bc663313e2c69af57431825f59792c7529af2fb74f3cc"
+    },
+    {
+      "file": "plugins/nvd/nvd-drupal-cve-2026-132165-3.json",
+      "sha256": "84ffe504a196fbff3580d6ebfc67145aff0b844842fd103d8d7bbc768cf8ddf3"
+    },
+    {
+      "file": "plugins/nvd/nvd-drupal-cve-2026-136716-1.json",
+      "sha256": "d11c9b8a5904008dc9432c6c0845e649d3e4294141e61acadae11efbc307ada6"
+    },
+    {
+      "file": "plugins/nvd/nvd-drupal-cve-2026-136716-2.json",
+      "sha256": "c21c2366000d50bbf17f9ee285ec76edd7e7f8351ca5a2c9a9e54caf1247aefc"
+    },
+    {
+      "file": "plugins/nvd/nvd-drupal-cve-2026-136716-3.json",
+      "sha256": "3df40a8557079e4a24194300bc0707f8c0d5c259f7c6e25d8acefbd5701739f4"
     },
     {
       "file": "plugins/nvd/nvd-drupal-cve-2026-9082-1.json",
