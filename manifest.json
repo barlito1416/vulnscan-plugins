@@ -1550,10 +1550,6 @@
       "sha256": "cb939c9cc5386b663d4e6971a6546f7bbfb98988df7b34d17b538e61c4711301"
     },
     {
-      "file": "plugins/nvd/nvd-exchange-cve-2017-11932.json",
-      "sha256": "0b52ceda9b894c290a55a3640576843e648aa0dc867386a98a25cc4253b79da9"
-    },
-    {
       "file": "plugins/nvd/nvd-exchange-cve-2018-0986-1.json",
       "sha256": "dd42bdb26e4c746418f5035e80bc05bc148af5aeff8dd8b5cb994afc3491d2d0"
     },
@@ -1598,28 +1594,8 @@
       "sha256": "eb077f85ccdcbf5f602138d812e9e54e668c7fbed7630b67a355c29d727a60eb"
     },
     {
-      "file": "plugins/nvd/nvd-exchange-cve-2019-0724-1.json",
-      "sha256": "bd647f9569f052df000b3addb21c6e996d5f370a970d454c76927d8a39c910af"
-    },
-    {
-      "file": "plugins/nvd/nvd-exchange-cve-2019-0724-2.json",
-      "sha256": "45485c3e03bff81eb3b61c6432bbcf63153671cd01eca8934afb3f9ed092b8d3"
-    },
-    {
-      "file": "plugins/nvd/nvd-exchange-cve-2019-0724-3.json",
-      "sha256": "cfa24377014d3841dec9124c4246bd1e82ea578e17e0014b6151cd015aecad1a"
-    },
-    {
-      "file": "plugins/nvd/nvd-exchange-cve-2019-0724-4.json",
-      "sha256": "498a2feed3a29d11b09101472951f3f43bd7f5648982e983f27d8fe78f142e2d"
-    },
-    {
       "file": "plugins/nvd/nvd-exchange-cve-2019-1136-1.json",
       "sha256": "365ec33fa941c13186ac01d9ac41bebef5f281295065f8bcaa57868c566b4611"
-    },
-    {
-      "file": "plugins/nvd/nvd-exchange-cve-2019-1136-2.json",
-      "sha256": "b9cba61017f05c8b2568a6c869dc7514dcc1f6af11f4e3a7e80f58010883a753"
     },
     {
       "file": "plugins/nvd/nvd-exchange-cve-2019-1373-1.json",
@@ -2140,6 +2116,30 @@
     {
       "file": "plugins/nvd/nvd-exchange-cve-2026-69641-2.json",
       "sha256": "911f04a50e0f024c65fc8c0937aa9f9a761d489cecfcc6cbaa8d8adae1e3d7af"
+    },
+    {
+      "file": "plugins/nvd/nvd-exchange-cve-2026-70279-1.json",
+      "sha256": "076125e1168931029f58abe2c67642cb36d931ad708ca628d3a3b104e8070a3e"
+    },
+    {
+      "file": "plugins/nvd/nvd-exchange-cve-2026-70279-2.json",
+      "sha256": "3428f9f33f3482546a4c52a00281917ac70906aa0394e9b8e5507b0c2a5ebfaf"
+    },
+    {
+      "file": "plugins/nvd/nvd-exchange-cve-2026-70571-1.json",
+      "sha256": "27a0b29d222c1a7f04fdc93f68e46b5350dff22be5466a13b954b8176bd90091"
+    },
+    {
+      "file": "plugins/nvd/nvd-exchange-cve-2026-70571-2.json",
+      "sha256": "a30c5fc1301aef6167209a7dc5a562f19a4f1eb1c74be75f09f1669401add2d4"
+    },
+    {
+      "file": "plugins/nvd/nvd-exchange-cve-2026-77910-1.json",
+      "sha256": "283548660e48a995a424c172633fcd0e86f049ac99c7e4568c9012e53a4a6eb5"
+    },
+    {
+      "file": "plugins/nvd/nvd-exchange-cve-2026-77910-2.json",
+      "sha256": "43d9b190a95c6e4af3b49530c3f2a13d840d8edbbd573239348e71d5e9b79aeb"
     },
     {
       "file": "plugins/nvd/nvd-exchange-cve-2026-96940-1.json",
